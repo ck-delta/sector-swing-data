@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-18",
  "live_start": "2026-11-27",
  "notes": [
   "All returns are gross of every cost: brokerage, taxes, slippage, futures roll and funding.",
@@ -11,32 +11,32 @@
  ],
  "benchmark": {
   "universe_long": {
-   "ann": 21.74,
+   "ann": 22.51,
    "maxdd": -15.36
   },
   "universe_short": {
-   "ann": -19.84,
+   "ann": -20.33,
    "maxdd": -70.12
   },
   "nifty": {
-   "ann": 8.17,
+   "ann": 8.62,
    "maxdd": -16.47
   }
  },
  "summary": {
   "backtest": {
    "buy": {
-    "n": 276,
-    "hit": 43.48,
-    "avg": 4.5,
-    "ann": 18.53,
-    "maxdd": -31.45
+    "n": 275,
+    "hit": 43.64,
+    "avg": 4.54,
+    "ann": 21.69,
+    "maxdd": -21.8
    },
    "short": {
-    "n": 416,
-    "hit": 29.09,
-    "avg": -0.63,
-    "ann": -19.61,
+    "n": 414,
+    "hit": 28.74,
+    "avg": -0.64,
+    "ann": -19.75,
     "maxdd": -74.28
    }
   },
@@ -47,13 +47,58 @@
     "avg": null
    },
    "short": {
-    "n": 0,
-    "hit": null,
-    "avg": null
+    "n": 1,
+    "hit": 0.0,
+    "avg": -0.25
    }
   }
  },
  "trades": [
+  {
+   "source": "live",
+   "ranked_on": "2026-12-11",
+   "symbol": "MUTHOOTFIN",
+   "side": "short",
+   "sector": "Financial Services",
+   "trigger": 2463.6,
+   "entry_date": "2026-12-14",
+   "entry_price": 2463.6,
+   "exit_date": null,
+   "exit_price": null,
+   "ret_pct": null,
+   "exit_reason": null,
+   "status": "open"
+  },
+  {
+   "source": "live",
+   "ranked_on": "2026-12-11",
+   "symbol": "IDEA",
+   "side": "short",
+   "sector": "IT and Telecom",
+   "trigger": 11.58,
+   "entry_date": "2026-12-14",
+   "entry_price": 11.58,
+   "exit_date": null,
+   "exit_price": null,
+   "ret_pct": null,
+   "exit_reason": null,
+   "status": "open"
+  },
+  {
+   "source": "live",
+   "ranked_on": "2026-12-11",
+   "symbol": "ADANIENT",
+   "side": "short",
+   "sector": "Metals and Materials",
+   "trigger": 2455.1,
+   "entry_date": "2026-12-15",
+   "entry_price": 2455.1,
+   "exit_date": null,
+   "exit_price": null,
+   "ret_pct": null,
+   "exit_reason": null,
+   "status": "open"
+  },
   {
    "source": "live",
    "ranked_on": "2026-12-04",
@@ -65,7 +110,7 @@
    "entry_price": 152.61,
    "exit_date": null,
    "exit_price": null,
-   "ret_pct": -1.09,
+   "ret_pct": null,
    "exit_reason": null,
    "status": "open"
   },
@@ -80,7 +125,7 @@
    "entry_price": 722.4,
    "exit_date": null,
    "exit_price": null,
-   "ret_pct": -4.57,
+   "ret_pct": null,
    "exit_reason": null,
    "status": "open"
   },
@@ -95,7 +140,7 @@
    "entry_price": 256.5,
    "exit_date": null,
    "exit_price": null,
-   "ret_pct": -3.96,
+   "ret_pct": null,
    "exit_reason": null,
    "status": "open"
   },
@@ -108,11 +153,11 @@
    "trigger": 10465.0,
    "entry_date": "2026-11-30",
    "entry_price": 10465.0,
-   "exit_date": null,
-   "exit_price": null,
-   "ret_pct": 0.14,
-   "exit_reason": null,
-   "status": "open"
+   "exit_date": "2026-12-14",
+   "exit_price": 10491.0,
+   "ret_pct": -0.25,
+   "exit_reason": "B",
+   "status": "closed"
   },
   {
    "source": "backtest",
@@ -170,7 +215,7 @@
    "entry_price": 3772.6,
    "exit_date": null,
    "exit_price": null,
-   "ret_pct": 8.85,
+   "ret_pct": null,
    "exit_reason": null,
    "status": "open"
   },
@@ -215,7 +260,7 @@
    "entry_price": 1363.7,
    "exit_date": null,
    "exit_price": null,
-   "ret_pct": 0.3,
+   "ret_pct": null,
    "exit_reason": null,
    "status": "open"
   },
@@ -230,7 +275,7 @@
    "entry_price": 9900.0,
    "exit_date": null,
    "exit_price": null,
-   "ret_pct": 28.49,
+   "ret_pct": null,
    "exit_reason": null,
    "status": "open"
   },
@@ -245,7 +290,7 @@
    "entry_price": 1872.0,
    "exit_date": null,
    "exit_price": null,
-   "ret_pct": 0.03,
+   "ret_pct": null,
    "exit_reason": null,
    "status": "open"
   },
@@ -260,7 +305,7 @@
    "entry_price": 447.15,
    "exit_date": null,
    "exit_price": null,
-   "ret_pct": 16.4,
+   "ret_pct": null,
    "exit_reason": null,
    "status": "open"
   },
@@ -290,7 +335,7 @@
    "entry_price": 891.13,
    "exit_date": null,
    "exit_price": null,
-   "ret_pct": 7.22,
+   "ret_pct": null,
    "exit_reason": null,
    "status": "open"
   },
@@ -320,7 +365,7 @@
    "entry_price": 1384.8,
    "exit_date": null,
    "exit_price": null,
-   "ret_pct": 10.93,
+   "ret_pct": null,
    "exit_reason": null,
    "status": "open"
   },
@@ -335,7 +380,7 @@
    "entry_price": 1970.0,
    "exit_date": null,
    "exit_price": null,
-   "ret_pct": 15.18,
+   "ret_pct": null,
    "exit_reason": null,
    "status": "open"
   },
@@ -1250,7 +1295,7 @@
    "entry_price": 1237.37,
    "exit_date": null,
    "exit_price": null,
-   "ret_pct": 120.14,
+   "ret_pct": null,
    "exit_reason": null,
    "status": "open"
   },
@@ -4455,9 +4500,9 @@
    "symbol": "HCLTECH",
    "side": "buy",
    "sector": "IT and Telecom",
-   "trigger": 1727.6,
+   "trigger": 1727.59,
    "entry_date": "2024-10-28",
-   "entry_price": 1727.6,
+   "entry_price": 1727.59,
    "exit_date": "2025-01-15",
    "exit_price": 1690.57,
    "ret_pct": -2.14,
@@ -4815,7 +4860,7 @@
    "symbol": "DIXON",
    "side": "buy",
    "sector": "Industrials and Infra",
-   "trigger": 13373.86,
+   "trigger": 13373.87,
    "entry_date": "2024-08-26",
    "entry_price": 13377.96,
    "exit_date": "2024-09-09",
@@ -5370,9 +5415,9 @@
    "symbol": "UPL",
    "side": "buy",
    "sector": "Metals and Materials",
-   "trigger": 534.44,
+   "trigger": 534.45,
    "entry_date": "2024-06-10",
-   "entry_price": 534.44,
+   "entry_price": 534.45,
    "exit_date": "2024-07-26",
    "exit_price": 518.43,
    "ret_pct": -3.0,
@@ -5435,7 +5480,7 @@
    "entry_price": 968.93,
    "exit_date": "2024-06-07",
    "exit_price": 1045.23,
-   "ret_pct": -7.87,
+   "ret_pct": -7.88,
    "exit_reason": "B",
    "status": "closed"
   },
@@ -7414,7 +7459,7 @@
    "entry_date": "2023-06-06",
    "entry_price": 1146.07,
    "exit_date": "2023-06-30",
-   "exit_price": 1163.51,
+   "exit_price": 1163.5,
    "ret_pct": -1.52,
    "exit_reason": "B",
    "status": "closed"
@@ -7459,7 +7504,7 @@
    "entry_date": "2023-05-29",
    "entry_price": 3676.19,
    "exit_date": "2023-07-25",
-   "exit_price": 4006.21,
+   "exit_price": 4006.22,
    "ret_pct": 8.98,
    "exit_reason": "A",
    "status": "closed"
@@ -7580,7 +7625,7 @@
    "entry_price": 269.4,
    "exit_date": "2023-05-23",
    "exit_price": 272.84,
-   "ret_pct": -1.27,
+   "ret_pct": -1.28,
    "exit_reason": "B",
    "status": "closed"
   },
@@ -9341,6 +9386,21 @@
   },
   {
    "source": "backtest",
+   "ranked_on": "2022-06-24",
+   "symbol": "EICHERMOT",
+   "side": "buy",
+   "sector": "Auto",
+   "trigger": 2762.31,
+   "entry_date": "2022-06-27",
+   "entry_price": 2762.31,
+   "exit_date": "2022-10-12",
+   "exit_price": 3273.37,
+   "ret_pct": 18.5,
+   "exit_reason": "A",
+   "status": "closed"
+  },
+  {
+   "source": "backtest",
    "ranked_on": "2022-06-17",
    "symbol": "ITC",
    "side": "buy",
@@ -9546,21 +9606,6 @@
    "exit_date": "2022-06-14",
    "exit_price": 656.41,
    "ret_pct": -8.86,
-   "exit_reason": "A",
-   "status": "closed"
-  },
-  {
-   "source": "backtest",
-   "ranked_on": "2022-05-20",
-   "symbol": "EICHERMOT",
-   "side": "buy",
-   "sector": "Auto",
-   "trigger": 2629.73,
-   "entry_date": "2022-05-24",
-   "entry_price": 2629.73,
-   "exit_date": "2022-10-12",
-   "exit_price": 3273.37,
-   "ret_pct": 24.47,
    "exit_reason": "A",
    "status": "closed"
   },
@@ -10512,6 +10557,21 @@
   {
    "source": "backtest",
    "ranked_on": "2021-12-17",
+   "symbol": "TATACONSUM",
+   "side": "short",
+   "sector": "Consumer",
+   "trigger": 691.8,
+   "entry_date": "2021-12-20",
+   "entry_price": 688.34,
+   "exit_date": "2021-12-30",
+   "exit_price": 700.0,
+   "ret_pct": -1.69,
+   "exit_reason": "B",
+   "status": "closed"
+  },
+  {
+   "source": "backtest",
+   "ranked_on": "2021-12-17",
    "symbol": "SHRIRAMFIN",
    "side": "short",
    "sector": "Financial Services",
@@ -10566,66 +10626,6 @@
    "exit_date": "2022-01-03",
    "exit_price": 530.28,
    "ret_pct": -6.52,
-   "exit_reason": "B",
-   "status": "closed"
-  },
-  {
-   "source": "backtest",
-   "ranked_on": "2021-12-10",
-   "symbol": "TATACONSUM",
-   "side": "short",
-   "sector": "Consumer",
-   "trigger": 713.82,
-   "entry_date": "2021-12-14",
-   "entry_price": 713.82,
-   "exit_date": "2021-12-30",
-   "exit_price": 700.0,
-   "ret_pct": 1.93,
-   "exit_reason": "B",
-   "status": "closed"
-  },
-  {
-   "source": "backtest",
-   "ranked_on": "2021-12-10",
-   "symbol": "DIVISLAB",
-   "side": "short",
-   "sector": "Pharma and Healthcare",
-   "trigger": 4355.36,
-   "entry_date": "2021-12-13",
-   "entry_price": 4355.36,
-   "exit_date": "2021-12-29",
-   "exit_price": 4446.54,
-   "ret_pct": -2.09,
-   "exit_reason": "B",
-   "status": "closed"
-  },
-  {
-   "source": "backtest",
-   "ranked_on": "2021-12-10",
-   "symbol": "BSE",
-   "side": "buy",
-   "sector": "Financial Services",
-   "trigger": 228.62,
-   "entry_date": "2021-12-13",
-   "entry_price": 228.62,
-   "exit_date": "2021-12-22",
-   "exit_price": 198.46,
-   "ret_pct": -13.19,
-   "exit_reason": "A",
-   "status": "closed"
-  },
-  {
-   "source": "backtest",
-   "ranked_on": "2021-12-10",
-   "symbol": "BAJAJ-AUTO",
-   "side": "short",
-   "sector": "Auto",
-   "trigger": 2893.03,
-   "entry_date": "2021-12-16",
-   "entry_price": 2893.03,
-   "exit_date": "2021-12-29",
-   "exit_price": 2850.47,
-   "ret_pct": 1.47,
    "exit_reason": "B",
    "status": "closed"
   }
